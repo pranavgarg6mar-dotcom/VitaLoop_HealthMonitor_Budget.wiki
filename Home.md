@@ -1,0 +1,1 @@
+Welcome to the VitaLoop_HealthMonitor_Budget wiki! This is just a way for me to describe everything that's going on in the project so far. Ill keep updating this constantly till the project is finished (ETA March 2027)
