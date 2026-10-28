@@ -4,3 +4,9 @@ The four members are:-
 * Maanya
 * Atharva
 * Vedant
+
+> We have been working on the pitch video for the competition. Our roles basically are - 
+> * Pranav - Explains technical details
+> * Vedant - Acts as a vounteer and explains the working
+> * Atharva - Explains the problem, and why these components were chosen
+> * Maanya - Same as Atharva
